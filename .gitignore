@@ -1,0 +1,29 @@
+# Byte-compiled / cache / entornos
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.conda/
+
+# Jupyter / IDEs / sistema operativo
+.ipynb_checkpoints/
+.spyderproject
+.spyproject
+.vscode/
+.idea/
+.DS_Store
+
+# Datos y artefactos pesados (ajusta si quieres versionar algún CSV puntual)
+data/raw/
+data/external/
+*.csv
+!reports/submission.csv
+
+# Modelos serializados o archivos temporales grandes
+*.pkl
+*.joblib
+*.h5
+*.parquet
